@@ -1,0 +1,3 @@
+# Ignore local audit output and temporary data
+
+audit.log
